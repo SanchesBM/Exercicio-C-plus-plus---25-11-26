@@ -26,7 +26,7 @@ int main(){
             cout <<"Digite o numero dele(a): ";
             cin >>telefone;
 
-            //isso aqui serve pra salvar o contato dentro do map
+            //isso aqui serve pra salvar o contato dentro do map, o nome é como se fosse o indice
             contatos[nome] = telefone;
             cout <<"\nCadastro realizado com sucesso" <<endl;
             break;
@@ -55,4 +55,5 @@ int main(){
     }
 
     return 0;
+
 }
